@@ -10,6 +10,7 @@
 
 ### 病虫害为害农作物的图片
 ![](https://github.com/SUSTC-XLAB/AGAPP/blob/master/image/2.jpg)
-![](https://github.com/SUSTC-XLAB/AGAPP/blob/master/image/15.水稻细菌性条斑病.jpg)
+![](https://github.com/SUSTC-XLAB/AGAPP/blob/master/image/15.水稻细菌性条斑病.jpg)![](https://github.com/SUSTC-XLAB/AGAPP/blob/master/image/11.紫斑病.jpg)
+
 
 
