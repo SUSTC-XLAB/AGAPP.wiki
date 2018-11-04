@@ -10,6 +10,7 @@
 
 ### 病虫害为害农作物的图片
 ![](https://github.com/SUSTC-XLAB/AGAPP/blob/master/image/图片1.png)
+![](https://github.com/SUSTC-XLAB/AGAPP/blob/master/image/图片2.png)
 
 
 
