@@ -9,8 +9,9 @@
 2. 技术到位率低，虽然我国已经建立了较为完善的农业保护体系，但由于经费不足，不但难以养队伍，更难以开展行之有效的技术推广普及工作，农民普遍缺乏病虫害识别综合防治技术知识，把农药当作唯一的控害抗灾手段，盲目用药使得农业病虫害防治工作难以得到有效的开展。
 
 ### 病虫害为害农作物的图片
-![](https://github.com/SUSTC-XLAB/AGAPP/blob/master/image/图片1.png)
+
 ![](https://github.com/SUSTC-XLAB/AGAPP/blob/master/image/图片2.png)
+![](https://github.com/SUSTC-XLAB/AGAPP/blob/master/image/图片3.png)
 
 
 
